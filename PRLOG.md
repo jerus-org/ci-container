@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+
+- deps: update dependency toolkit to v8.1.0(pr [#612])
+
 ## [1.5.3] - 2026-11-22
 
 ### Fixed
@@ -1801,6 +1807,8 @@ All notable changes to this project will be documented in this file.
 [#606]: https://github.com/jerus-org/ci-container/pull/606
 [#608]: https://github.com/jerus-org/ci-container/pull/608
 [#609]: https://github.com/jerus-org/ci-container/pull/609
+[#612]: https://github.com/jerus-org/ci-container/pull/612
+[Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.3...HEAD
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
 [1.5.2]: https://github.com/jerus-org/ci-container/compare/v1.5.1...v1.5.2
 [1.5.1]: https://github.com/jerus-org/ci-container/compare/v1.5.0...v1.5.1
