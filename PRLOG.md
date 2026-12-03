@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 
 - deps: update dependency toolkit to v8.1.1(pr [#617])
+- deps: update dependency cargo-expand to v1.0.129(pr [#616])
 
 ## [1.5.4] - 2026-11-29
 
@@ -1825,6 +1826,7 @@ All notable changes to this project will be documented in this file.
 [#614]: https://github.com/jerus-org/ci-container/pull/614
 [#615]: https://github.com/jerus-org/ci-container/pull/615
 [#617]: https://github.com/jerus-org/ci-container/pull/617
+[#616]: https://github.com/jerus-org/ci-container/pull/616
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
