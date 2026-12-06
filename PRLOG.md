@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 - docs-add CLAUDE.md with agent rules(pr [#619])
 - ci-add commit signature verification(pr [#620])
+- chore-add verify-signatures policy(pr [#621])
 
 ### Fixed
 
@@ -1836,6 +1837,7 @@ All notable changes to this project will be documented in this file.
 [#618]: https://github.com/jerus-org/ci-container/pull/618
 [#619]: https://github.com/jerus-org/ci-container/pull/619
 [#620]: https://github.com/jerus-org/ci-container/pull/620
+[#621]: https://github.com/jerus-org/ci-container/pull/621
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
