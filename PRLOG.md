@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- docs-add CLAUDE.md with agent rules(pr [#619])
+
 ### Fixed
 
 - deps: update dependency toolkit to v8.1.1(pr [#617])
@@ -1829,6 +1833,7 @@ All notable changes to this project will be documented in this file.
 [#617]: https://github.com/jerus-org/ci-container/pull/617
 [#616]: https://github.com/jerus-org/ci-container/pull/616
 [#618]: https://github.com/jerus-org/ci-container/pull/618
+[#619]: https://github.com/jerus-org/ci-container/pull/619
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
