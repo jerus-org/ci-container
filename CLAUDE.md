@@ -80,8 +80,9 @@ engine is needed for both.
 CircleCI on `jerus-org/circleci-toolkit` (pinned in the `orbs:` block of each
 file, bumped by Renovate).
 
-- Pull requests (`config.yml`): the toolkit `security` job and `test_rolling`,
-  which builds and tests the rolling image; `test_rolling` is skipped on `main`.
+- Pull requests (`config.yml`): commit-signature verification, the toolkit
+  `security` job and `test_rolling`, which builds and tests the rolling image;
+  `test_rolling` is skipped on `main`.
 - Release (`release.yml`, triggered manually): `calculate-versions`, an approval
   gate, `toolkit/release_prlog` (the workspace tag and `PRLOG.md`), then the
   `publish_audit`, `publish_base` and `publish_rolling` image pushes.
