@@ -16,6 +16,7 @@ All notable changes to this project will be documented in this file.
 - deps: update dependency cargo-expand to v1.0.129(pr [#616])
 - deps: update docker.io/library/rust docker tag to v1.100.1(pr [#618])
 - deps: update dependency wasmtime-cli to v51.0.1(pr [#625])
+- deps: update docker.io/library/rust:1.100.1 docker digest to df62ac7(pr [#622])
 
 ## [1.5.4] - 2026-11-29
 
@@ -1840,6 +1841,7 @@ All notable changes to this project will be documented in this file.
 [#620]: https://github.com/jerus-org/ci-container/pull/620
 [#621]: https://github.com/jerus-org/ci-container/pull/621
 [#625]: https://github.com/jerus-org/ci-container/pull/625
+[#622]: https://github.com/jerus-org/ci-container/pull/622
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
