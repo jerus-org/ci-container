@@ -44,7 +44,7 @@ workflows:
     when:
       and:
         - not:
-            equal: [scheduled_pipeline, << pipeline.trigger_source >>]
+            equal: [scheduled_pipeline, << pipeline.trigger.type >>]
     jobs:
       # Signature verification for trusted PRs (with write access for comments)
       - toolkit/verify_commit_signatures:
