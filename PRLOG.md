@@ -23,6 +23,7 @@ All notable changes to this project will be documented in this file.
 - deps: update dependency cargo-deny to v0.22.3(pr [#624])
 - deps: update dependency cargo-binstall to v1.30.0(pr [#631])
 - deps: update docker.io/library/rust:1.100.1 docker digest to 197e079(pr [#627])
+- deps: update ci-release-pipeline(pr [#628])
 
 ## [1.5.4] - 2026-11-29
 
@@ -1853,6 +1854,7 @@ All notable changes to this project will be documented in this file.
 [#626]: https://github.com/jerus-org/ci-container/pull/626
 [#631]: https://github.com/jerus-org/ci-container/pull/631
 [#627]: https://github.com/jerus-org/ci-container/pull/627
+[#628]: https://github.com/jerus-org/ci-container/pull/628
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
