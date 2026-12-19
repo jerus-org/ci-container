@@ -96,11 +96,11 @@ RUN \
 # (pcu calls gen-changelog; nextsv and pcu versioning are coupled — travel together)
 FROM installer AS build-release-pipeline
 # renovate: datasource=crate depName=gen-changelog packageName=gen-changelog versioning=semver-coerced
-ENV GEN_CHANGELOG_VERSION=0.1.13
+ENV GEN_CHANGELOG_VERSION=0.1.14
 # renovate: datasource=crate depName=kdeets packageName=kdeets versioning=semver-coerced
 ENV KDEETS_VERSION=0.1.34
 # renovate: datasource=crate depName=nextsv packageName=nextsv versioning=semver-coerced
-ENV NEXTSV_VERSION=0.19.39
+ENV NEXTSV_VERSION=0.19.40
 # renovate: datasource=crate depName=pcu packageName=pcu versioning=semver-coerced
 ENV PCU_VERSION=0.7.0
 RUN \
@@ -164,11 +164,11 @@ ENV CIRCLECI_JUNIT_FIX_VERSION=0.2.3
 # renovate: datasource=crate depName=cull-gmail packageName=cull-gmail versioning=semver-coerced
 ENV CULL_GMAIL_VERSION=0.1.12
 # renovate: datasource=crate depName=gen-changelog packageName=gen-changelog versioning=semver-coerced
-ENV GEN_CHANGELOG_VERSION=0.1.13
+ENV GEN_CHANGELOG_VERSION=0.1.14
 # renovate: datasource=crate depName=kdeets packageName=kdeets versioning=semver-coerced
 ENV KDEETS_VERSION=0.1.34
 # renovate: datasource=crate depName=nextsv packageName=nextsv versioning=semver-coerced
-ENV NEXTSV_VERSION=0.19.39
+ENV NEXTSV_VERSION=0.19.40
 # renovate: datasource=crate depName=pcu packageName=pcu versioning=semver-coerced
 ENV PCU_VERSION=0.7.0
 # renovate: datasource=crate depName=rsign2 packageName=rsign2 versioning=semver-coerced
