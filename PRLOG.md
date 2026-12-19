@@ -10,6 +10,7 @@ All notable changes to this project will be documented in this file.
 - ci-add commit signature verification(pr [#620])
 - chore-add verify-signatures policy(pr [#621])
 - chore-fail verify job on external contributors(pr [#626])
+- ci-Replace deprecated pipeline value(pr #632)
 
 ### Fixed
 
