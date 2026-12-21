@@ -78,7 +78,7 @@ ENV CIRCLECI_JUNIT_FIX_VERSION=0.2.3
 # renovate: datasource=crate depName=rsign2 packageName=rsign2 versioning=semver-coerced
 ENV RSIGN2_VERSION=0.7.0
 # renovate: datasource=crate depName=sccache packageName=sccache versioning=semver-coerced
-ENV SCCACHE_VERSION=0.21.0
+ENV SCCACHE_VERSION=0.22.0
 RUN \
     cargo binstall --locked cargo-about --version "${CARGO_ABOUT_VERSION}" --no-confirm; \
     cargo binstall --locked cargo-docs-rs --version "${CARGO_DOCS_RS_VERSION}" --no-confirm; \
@@ -174,7 +174,7 @@ ENV PCU_VERSION=0.7.0
 # renovate: datasource=crate depName=rsign2 packageName=rsign2 versioning=semver-coerced
 ENV RSIGN2_VERSION=0.7.0
 # renovate: datasource=crate depName=sccache packageName=sccache versioning=semver-coerced
-ENV SCCACHE_VERSION=0.21.0
+ENV SCCACHE_VERSION=0.22.0
 # renovate: datasource=crate depName=wasm-pack packageName=wasm-pack versioning=semver-coerced
 ENV WASMPACK_VERSION=0.15.2
 # renovate: datasource=crate depName=wasmtime-cli packageName=wasmtime-cli versioning=semver-coerced
