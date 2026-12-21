@@ -27,6 +27,7 @@ All notable changes to this project will be documented in this file.
 - deps: update ci-wasm-tools(pr [#629])
 - deps: update dependency cargo-nextest to v0.9.154(pr [#630])
 - deps: update dependency wasmtime-cli to v52(pr [#637])
+- deps: update docker.io/library/rust:1.100.1 docker digest to d8efef4(pr [#633])
 
 ## [1.5.4] - 2026-11-29
 
@@ -1861,6 +1862,7 @@ All notable changes to this project will be documented in this file.
 [#629]: https://github.com/jerus-org/ci-container/pull/629
 [#630]: https://github.com/jerus-org/ci-container/pull/630
 [#637]: https://github.com/jerus-org/ci-container/pull/637
+[#633]: https://github.com/jerus-org/ci-container/pull/633
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
