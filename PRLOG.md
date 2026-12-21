@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.5.5] - 2026-12-21
 
 ### Changed
 
@@ -1869,7 +1869,7 @@ All notable changes to this project will be documented in this file.
 [#634]: https://github.com/jerus-org/ci-container/pull/634
 [#635]: https://github.com/jerus-org/ci-container/pull/635
 [#636]: https://github.com/jerus-org/ci-container/pull/636
-[Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.4...HEAD
+[1.5.5]: https://github.com/jerus-org/ci-container/compare/v1.5.4...v1.5.5
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
 [1.5.2]: https://github.com/jerus-org/ci-container/compare/v1.5.1...v1.5.2
