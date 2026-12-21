@@ -23,7 +23,7 @@
 # Renovate bump to any individual tool only invalidates that one stage.
 FROM docker.io/library/rust:1.100.1@sha256:d8efef4176c256ac3b3a94cb964ce570e37906df5a818b4e8a0993a886b5932f AS installer
 # renovate: datasource=crate depName=cargo-binstall packageName=cargo-binstall versioning=semver-coerced
-ENV CARGO_BINSTALL_VERSION=1.30.0
+ENV CARGO_BINSTALL_VERSION=1.31.0
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 # Native build deps for the Rust toolchain, sized so builds stay robust as
 # the unpinned `rust` tag follows Debian stable forward (trixie today, its
@@ -138,7 +138,7 @@ LABEL org.opencontainers.image.version=${RELEASE_VERSION} \
 # Tool versions — available at runtime in all downstream stages (final, wasi, test).
 # Renovate keeps these in sync via the datasource comments.
 # renovate: datasource=crate depName=cargo-binstall packageName=cargo-binstall versioning=semver-coerced
-ENV CARGO_BINSTALL_VERSION=1.30.0
+ENV CARGO_BINSTALL_VERSION=1.31.0
 # renovate: datasource=crate depName=cargo-audit packageName=cargo-audit versioning=semver-coerced
 ENV CARGO_AUDIT_VERSION=0.23.0
 # renovate: datasource=crate depName=cargo-deny packageName=cargo-deny versioning=semver-coerced
