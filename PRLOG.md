@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - deps: update dependency gen-changelog to v0.2.0(pr [#641])
 - deps: update dependency cull-gmail to v0.1.13(pr [#638])
 - deps: update dependency toolkit to v8.1.2(pr [#639])
+- deps: update dependency wasmtime-cli to v52.0.1(pr [#640])
 
 ## [1.5.5] - 2026-12-21
 
@@ -1880,6 +1881,7 @@ All notable changes to this project will be documented in this file.
 [#641]: https://github.com/jerus-org/ci-container/pull/641
 [#638]: https://github.com/jerus-org/ci-container/pull/638
 [#639]: https://github.com/jerus-org/ci-container/pull/639
+[#640]: https://github.com/jerus-org/ci-container/pull/640
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.5...HEAD
 [1.5.5]: https://github.com/jerus-org/ci-container/compare/v1.5.4...v1.5.5
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
