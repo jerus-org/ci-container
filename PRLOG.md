@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+
+- deps: update dependency gen-changelog to v0.2.0(pr [#641])
+
 ## [1.5.5] - 2026-12-21
 
 ### Changed
@@ -1869,6 +1875,8 @@ All notable changes to this project will be documented in this file.
 [#634]: https://github.com/jerus-org/ci-container/pull/634
 [#635]: https://github.com/jerus-org/ci-container/pull/635
 [#636]: https://github.com/jerus-org/ci-container/pull/636
+[#641]: https://github.com/jerus-org/ci-container/pull/641
+[Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.5...HEAD
 [1.5.5]: https://github.com/jerus-org/ci-container/compare/v1.5.4...v1.5.5
 [1.5.4]: https://github.com/jerus-org/ci-container/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/jerus-org/ci-container/compare/v1.5.2...v1.5.3
