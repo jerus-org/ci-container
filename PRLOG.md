@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 - deps: update dependency gen-changelog to v0.3.0(pr [#644])
 - deps: update ci-cargo-ecosystem(pr [#642])
+- deps: update dependency toolkit to v8.1.3(pr [#643])
 
 ## [1.5.6] - 2026-12-23
 
@@ -1891,6 +1892,7 @@ All notable changes to this project will be documented in this file.
 [#640]: https://github.com/jerus-org/ci-container/pull/640
 [#644]: https://github.com/jerus-org/ci-container/pull/644
 [#642]: https://github.com/jerus-org/ci-container/pull/642
+[#643]: https://github.com/jerus-org/ci-container/pull/643
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.6...HEAD
 [1.5.6]: https://github.com/jerus-org/ci-container/compare/v1.5.5...v1.5.6
 [1.5.5]: https://github.com/jerus-org/ci-container/compare/v1.5.4...v1.5.5
