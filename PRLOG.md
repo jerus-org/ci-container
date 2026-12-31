@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 
 - deps: update docker.io/library/rust docker tag to v1.101.0(pr [#648])
+- deps: update ci-cargo-ecosystem(pr [#645])
 
 ## [1.5.7] - 2026-12-27
 
@@ -1900,6 +1901,7 @@ All notable changes to this project will be documented in this file.
 [#642]: https://github.com/jerus-org/ci-container/pull/642
 [#643]: https://github.com/jerus-org/ci-container/pull/643
 [#648]: https://github.com/jerus-org/ci-container/pull/648
+[#645]: https://github.com/jerus-org/ci-container/pull/645
 [Unreleased]: https://github.com/jerus-org/ci-container/compare/v1.5.7...HEAD
 [1.5.7]: https://github.com/jerus-org/ci-container/compare/v1.5.6...v1.5.7
 [1.5.6]: https://github.com/jerus-org/ci-container/compare/v1.5.5...v1.5.6
